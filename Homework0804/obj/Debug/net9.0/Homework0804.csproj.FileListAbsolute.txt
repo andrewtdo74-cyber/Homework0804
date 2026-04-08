@@ -12,3 +12,4 @@ E:\Homework0804\Homework0804\obj\Debug\net9.0\refint\Homework0804.dll
 E:\Homework0804\Homework0804\obj\Debug\net9.0\Homework0804.pdb
 E:\Homework0804\Homework0804\obj\Debug\net9.0\Homework0804.genruntimeconfig.cache
 E:\Homework0804\Homework0804\obj\Debug\net9.0\ref\Homework0804.dll
+E:\Homework0804\Homework0804\obj\Debug\net9.0\Homework0804.sourcelink.json
