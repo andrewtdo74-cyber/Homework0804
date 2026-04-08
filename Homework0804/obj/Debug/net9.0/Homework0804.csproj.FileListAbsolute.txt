@@ -1,0 +1,14 @@
+E:\Homework0804\Homework0804\bin\Debug\net9.0\Homework0804.exe
+E:\Homework0804\Homework0804\bin\Debug\net9.0\Homework0804.deps.json
+E:\Homework0804\Homework0804\bin\Debug\net9.0\Homework0804.runtimeconfig.json
+E:\Homework0804\Homework0804\bin\Debug\net9.0\Homework0804.dll
+E:\Homework0804\Homework0804\bin\Debug\net9.0\Homework0804.pdb
+E:\Homework0804\Homework0804\obj\Debug\net9.0\Homework0804.GeneratedMSBuildEditorConfig.editorconfig
+E:\Homework0804\Homework0804\obj\Debug\net9.0\Homework0804.AssemblyInfoInputs.cache
+E:\Homework0804\Homework0804\obj\Debug\net9.0\Homework0804.AssemblyInfo.cs
+E:\Homework0804\Homework0804\obj\Debug\net9.0\Homework0804.csproj.CoreCompileInputs.cache
+E:\Homework0804\Homework0804\obj\Debug\net9.0\Homework0804.dll
+E:\Homework0804\Homework0804\obj\Debug\net9.0\refint\Homework0804.dll
+E:\Homework0804\Homework0804\obj\Debug\net9.0\Homework0804.pdb
+E:\Homework0804\Homework0804\obj\Debug\net9.0\Homework0804.genruntimeconfig.cache
+E:\Homework0804\Homework0804\obj\Debug\net9.0\ref\Homework0804.dll
